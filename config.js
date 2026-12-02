@@ -27,5 +27,5 @@ window.SITE_CONFIG = {
   // After you sign up at goatcounter.com, put your site code here.
   // Example: if your dashboard is https://curerbf.goatcounter.com,
   // the code is "curerbf". Leave "" to turn the counter off.
-  goatcounterCode: "",
+  goatcounterCode: "rjurden",
 };
