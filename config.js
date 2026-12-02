@@ -16,11 +16,17 @@ window.SITE_CONFIG = {
   // Put the image files in the "photos" folder and list them here.
   // JPG, PNG, WEBP, and SVG all work.
   photos: [
-    "photos/placeholder-1.svg",
-    "photos/placeholder-2.svg",
-    "photos/placeholder-3.svg",
-    "photos/placeholder-4.svg",
-    "photos/placeholder-5.svg",
+    "photos/1.png",
+    "photos/2.png",
+    "photos/3.png",
+    "photos/4.png",
+    "photos/5.png",
+    "photos/6.png",
+    "photos/7.png",
+    "photos/8.png",
+    "photos/9.png",
+    "photos/10.png",
+    "photos/11.png",
   ],
 
   // Visitor counter (uses GoatCounter, free for personal sites).
