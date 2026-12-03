@@ -16,9 +16,9 @@ window.SITE_CONFIG = {
   // Put the image files in the "photos" folder and list them here.
   // JPG, PNG, WEBP, and SVG all work.
   photos: [
-    "photos/1.png",
-    "photos/2.png",
     "photos/3.png",
+    "photos/2.png",
+    "photos/1.png",
     "photos/4.png",
     "photos/5.png",
     "photos/6.png",
